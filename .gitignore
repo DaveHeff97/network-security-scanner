@@ -1,0 +1,4 @@
+scan_reports/
+*.json
+*.pyc
+__pycache__/
